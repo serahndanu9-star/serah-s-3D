@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serah's 3D City Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏙️ SERAH'S 3D CITY</h1>
+        <p>Build your dream city!</p>
+    </header>
+
+    <main>
+        <div id="city-container"></div>
+
+        <div class="controls">
+            <h2>City Controls</h2>
+
+            <button id="addBuilding">🏢 Add Building</button>
+            <button id="dayMode">☀️ Day Mode</button>
+            <button id="nightMode">🌙 Night Mode</button>
+            <button id="resetCity">🔄 Reset City</button>
+        </div>
+    </main>
+        
+     <script type="importmap">
+{
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+}
+</script>
+   
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
